@@ -1,0 +1,9 @@
+Hola a todos. Lorem ipsum dolor sit amet.
+Esto es un archivo de prueba para el laboratorio.
+
+Más datos aquí.
+Líneas de ejemplo.
+
+Y más líneas.
+
+Fin del archivo.
